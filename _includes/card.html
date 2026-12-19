@@ -1,8 +1,10 @@
-<div class="card" style="max-width: 35rem;" >
-  <div class="card-body">
-    <h5 class="card-title text-center">
-      <b class="capitalize fs-1">{{ include.letter }}</b> <span class="text-body-secondary">jak</span> <b class="uppercase">{{ include.mark }}</b>
-    </h5>
+<div class="col">
+  <div class="card h-100 mx-auto">
+    <div class="card-body">
+      <h5 class="card-title text-center">
+        <b class="capitalize fs-1">{{ include.letter }}</b> <span class="text-body-secondary">jak</span> <b class="uppercase">{{ include.mark }}</b>
+      </h5>
+    </div>
+    <img src="/assets/images/{{ include.mark }}.jpg" class="card-img-bottom" alt="{{ include.mark }}">
   </div>
-  <img src="/assets/images/{{ include.mark }}.jpg" class="card-img-bottom img-fluid" alt="{{ include.mark }}" width="600" height="350">
 </div>

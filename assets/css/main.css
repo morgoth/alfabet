@@ -1,3 +1,17 @@
+.card {
+  width: 100%;
+  max-width: 35rem;
+}
+
+.card-img-bottom {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(70vh, 28rem);
+  object-fit: contain;
+  background-color: #fff;
+}
+
 .uppercase {
   text-transform: uppercase;
 }
