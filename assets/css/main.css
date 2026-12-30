@@ -3,13 +3,25 @@
   max-width: 35rem;
 }
 
+.panel {
+  background-color: var(--bs-body-bg);
+}
+
+[data-bs-theme="dark"] .card {
+  --bs-card-bg: var(--bs-secondary-bg);
+}
+
+[data-bs-theme="dark"] .panel {
+  background-color: var(--bs-secondary-bg);
+}
+
 .card-img-bottom {
   display: block;
   width: 100%;
   height: auto;
   max-height: min(70vh, 28rem);
   object-fit: contain;
-  background-color: #fff;
+  background-color: var(--bs-card-bg);
 }
 
 .uppercase {

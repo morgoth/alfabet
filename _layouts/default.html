@@ -2,8 +2,21 @@
 <html lang="pl" class="h-100">
   <head>
     <meta charset="utf-8" />
+    <script>
+      (function () {
+        var query = window.matchMedia("(prefers-color-scheme: dark)");
+        var apply = function () {
+          document.documentElement.setAttribute("data-bs-theme", query.matches ? "dark" : "light");
+        };
+        apply();
+        query.addEventListener("change", apply);
+      })();
+    </script>
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f8f9fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#2b3035" media="(prefers-color-scheme: dark)" />
 
     {% seo %}
 
@@ -12,7 +25,7 @@
 
     <link rel="stylesheet" href="/assets/css/main.css">
   </head>
-  <body class="d-flex flex-column h-100 bg-light">
+  <body class="d-flex flex-column h-100 bg-body-tertiary">
     <nav class="navbar navbar-expand-lg rounded">
       <div class="container-fluid">
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Nawigacja">
@@ -31,7 +44,7 @@
       <hr>
       {{ content }}
     </section>
-    <footer class="mt-auto py-3 bg-light">
+    <footer class="mt-auto py-3 bg-body-tertiary">
       <div class="container">
         <div class="text-center text-muted">
           Zdjęcia pobrane z Pexels i DuckDuckGo (z wolną licencją) oraz własne |
